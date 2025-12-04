@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Level Up! - 상점</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body class="page-shop">
+<div class="container">
+
+    <header class="shop-header">
+        <a href="index.html" class="back-btn">←</a>
+        <h1 class="shop-title">Shop</h1>
+        <p class="shop-subtitle">
+            위에서는 쿠팡으로 실제 청소용품을, 아래에서는 포인트로 아이템을 구매해 보세요.
+        </p>
+    </header>
+
+    <!-- 1. 쿠팡 빠른 구매 -->
+    <section class="shop-card quick-links">
+        <h2 class="quick-title">청소 용품 빠르게 구매하기</h2>
+        <p class="quick-desc">
+            자주 쓰는 청소 용품을 쿠팡에서 바로 확인할 수 있어요.<br>
+            각 카드의 <strong>쿠팡 버튼</strong>을 누르면 새 창에서 링크가 열립니다.
+        </p>
+
+        <div class="quick-grid">
+
+            <article class="quick-card">
+                <div class="quick-icon">🧹</div>
+                <div class="quick-text">
+                    <div class="quick-name">미니 빗자루 세트</div>
+                    <div class="quick-sub">책상 & 바닥용</div>
+                    <button class="quick-btn"
+                        data-url="https://www.coupang.com/vp/products/8339648821?itemId=26078463793&vendorItemId=93059431059">
+                        쿠팡에서 보기
+                    </button>
+                </div>
+            </article>
+
+            <article class="quick-card">
+                <div class="quick-icon">🪥</div>
+                <div class="quick-text">
+                    <div class="quick-name">청소솔</div>
+                    <div class="quick-sub">틈새 청소 필수템</div>
+                    <button class="quick-btn"
+                        data-url="https://www.coupang.com/vp/products/8393087626?itemId=24262674166">
+                        쿠팡에서 보기
+                    </button>
+                </div>
+            </article>
+
+            <article class="quick-card">
+                <div class="quick-icon">🧻</div>
+                <div class="quick-text">
+                    <div class="quick-name">다용도 청소포</div>
+                    <div class="quick-sub">싱크대·책상·창틀</div>
+                    <button class="quick-btn"
+                        data-url="https://www.coupang.com/vp/products/7869912588?itemId=8220566862">
+                        쿠팡에서 보기
+                    </button>
+                </div>
+            </article>
+
+            <article class="quick-card">
+                <div class="quick-icon">🧴</div>
+                <div class="quick-text">
+                    <div class="quick-name">욕실 곰팡이 제거제</div>
+                    <div class="quick-sub">줄눈 곰팡이 제거</div>
+                    <button class="quick-btn"
+                        data-url="https://www.coupang.com/vp/products/7229548794?itemId=20815802410">
+                        쿠팡에서 보기
+                    </button>
+                </div>
+            </article>
+
+            <article class="quick-card">
+                <div class="quick-icon">🧽</div>
+                <div class="quick-text">
+                    <div class="quick-name">매직 블럭</div>
+                    <div class="quick-sub">찐때 제거 필수템</div>
+                    <button class="quick-btn"
+                        data-url="https://www.coupang.com/vp/products/7335560267?itemId=23451854893">
+                        쿠팡에서 보기
+                    </button>
+                </div>
+            </article>
+
+            <article class="quick-card">
+                <div class="quick-icon">🥿</div>
+                <div class="quick-text">
+                    <div class="quick-name">청소 슬리퍼</div>
+                    <div class="quick-sub">걸으면서 청소 끝!</div>
+                    <button class="quick-btn"
+                        data-url="https://www.coupang.com/vp/products/1957117000?itemId=3325647311&vendorItemId=72984322322">
+                        쿠팡에서 보기
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- 2. 포인트 상점 -->
+    <section class="shop-card point-store">
+
+        <div class="point-flex">
+
+            <div class="point-info">
+                <h2 class="point-title">Clean Level Up! 포인트 상점</h2>
+                <p class="point-desc">
+                    미션 완료 & 커뮤니티 활동으로 모은 포인트로<br>
+                    프로필 배지 · 아이콘 · 테마 등을 구매할 수 있어요!
+                </p>
+                <ul class="point-list">
+                    <li>미션 클리어 시 포인트 적립</li>
+                    <li>인증글 작성/댓글 시 보너스 포인트</li>
+                    <li>추후 마이페이지에서 아이템 적용 가능</li>
+                </ul>
+            </div>
+
+            <div class="point-banner">
+                <p class="point-banner-title">현재 보유 포인트</p>
+                <p class="point-banner-value">
+                    <span id="pointDisplay">1,200</span> P
+                </p>
+                <p class="point-banner-desc">포인트는 미션/커뮤니티 활동으로 자동 적립돼요.</p>
+            </div>
+
+        </div>
+
+        <h3 class="product-title">포인트로 구매할 수 있어요</h3>
+
+        <div class="product-grid">
+
+            <article class="product-card">
+                <div class="product-img">🏅</div>
+                <div class="product-name">오늘의 미션 7일 연속</div>
+                <div class="product-detail">7일 연속 수행 시 사용하는 한정 배지</div>
+                <div class="product-bottom">
+                    <span class="product-price">2000 P</span>
+                    <button class="buy-btn" data-product-name="오늘의 미션 7일 연속" data-product-price="2000">구매</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-img">✨</div>
+                <div class="product-name">물곰팡이 클리너</div>
+                <div class="product-detail">물곰팡이 10회 클리어 기념 배지</div>
+                <div class="product-bottom">
+                    <span class="product-price">1500 P</span>
+                    <button class="buy-btn" data-product-name="물곰팡이 클리너" data-product-price="1500">구매</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-img">🌙</div>
+                <div class="product-name">미드나잇 테마</div>
+                <div class="product-detail">밤에도 차분히 청소하고 싶을 때</div>
+                <div class="product-bottom">
+                    <span class="product-price">3000 P</span>
+                    <button class="buy-btn" data-product-name="미드나잇 테마" data-product-price="3000">구매</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-img">🧼</div>
+                <div class="product-name">청소 아이콘 세트</div>
+                <div class="product-detail">귀여운 청소 아이콘 묶음</div>
+                <div class="product-bottom">
+                    <span class="product-price">1800 P</span>
+                    <button class="buy-btn" data-product-name="청소 아이콘 세트" data-product-price="1800">구매</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-img">🛁</div>
+                <div class="product-name">욕실청소 마스터 배지</div>
+                <div class="product-detail">욕실 청소 루틴을 여러 번 하면 획득!</div>
+                <div class="product-bottom">
+                    <span class="product-price">2500 P</span>
+                    <button class="buy-btn" data-product-name="욕실청소 마스터 배지" data-product-price="2500">구매</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-img">📦</div>
+                <div class="product-name">정리정돈 아이콘 세트 2</div>
+                <div class="product-detail">박스·서랍·폴더 정리 아이콘 묶음</div>
+                <div class="product-bottom">
+                    <span class="product-price">1600 P</span>
+                    <button class="buy-btn" data-product-name="정리정돈 아이콘 세트 2" data-product-price="1600">구매</button>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+</div>
+</body>
+</html>

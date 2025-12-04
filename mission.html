@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Level Up! - 미션</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body class="page-mission">
+<div class="container">
+
+    <header class="mission-header">
+        <a href="index.html" class="back-btn" data-role="mission-back">←</a>
+        <h1 class="mission-title">Mission</h1>
+        <p class="mission-subtitle">
+            오늘의 미션으로 10분 안에 끝내는 청소 루틴을 실천해 보세요.
+        </p>
+    </header>
+
+    <section class="today-mission">
+        <div class="mission-badge">오늘의 미션</div>
+        <h2 class="today-title">물곰팡이 청소 루틴</h2>
+        <p class="today-desc">
+            싱크대·욕실 실리콘 틈에 생긴 물곰팡이를 3단계로 정리하는 루틴이에요.<br>
+            아래 순서를 천천히 따라가 보세요.
+        </p>
+    </section>
+
+    <section class="step-section">
+
+        <article class="step-card">
+            <div class="step-num">1</div>
+            <img src="image/step1.png" class="step-img" alt="세정제 뿌리기">
+            <h3 class="step-title">곰팡이 부위에 세정제 도포</h3>
+            <p class="step-text">
+                곰팡이가 낀 실리콘 틈, 배수구 주변에<br>
+                락스 계열 곰팡이 제거제를 충분히 뿌려주세요.<br>
+                <strong>환기 필수! 장갑 착용 잊지 않기</strong>
+            </p>
+        </article>
+
+        <article class="step-card">
+            <div class="step-num">2</div>
+            <img src="image/step2.png" class="step-img" alt="키친타월 덮기">
+            <h3 class="step-title">키친타월 덮고 20–30분 방치</h3>
+            <p class="step-text">
+                제거제가 날아가지 않도록<br>
+                키친타월을 밀착해서 덮어주세요.
+            </p>
+        </article>
+
+        <article class="step-card">
+            <div class="step-num">3</div>
+            <img src="image/step3.png" class="step-img" alt="솔로 문지르기">
+            <h3 class="step-title">솔로 문지르고 헹구기</h3>
+            <p class="step-text">
+                칫솔이나 작은 솔로 틈새를 꼼꼼히 문지르고<br>
+                따뜻한 물로 헹군 뒤 완전히 건조시켜 주세요.
+            </p>
+        </article>
+
+    </section>
+
+    <section class="checklist-section" id="checklistSection">
+        <h2 class="checklist-title">체크리스트</h2>
+        <p class="checklist-desc">
+            미션을 하면서 하나씩 체크해 보세요.<br>
+            모두 완료하면 오늘의 미션 클리어!
+        </p>
+
+        <ul class="checklist-list">
+            <li class="check-item">
+                <button class="check-toggle">
+                    <span class="check-icon"></span>
+                    <span class="check-text">환기하고 장갑·마스크 착용 완료</span>
+                </button>
+            </li>
+            <li class="check-item">
+                <button class="check-toggle">
+                    <span class="check-icon"></span>
+                    <span class="check-text">곰팡이 부위에 세정제 뿌리고 키친타월 덮기</span>
+                </button>
+            </li>
+            <li class="check-item">
+                <button class="check-toggle">
+                    <span class="check-icon"></span>
+                    <span class="check-text">20–30분 후 솔로 문지르고 깨끗이 헹구기</span>
+                </button>
+            </li>
+        </ul>
+    </section>
+
+    <section class="remaining-mission">
+        <h2 class="remaining-title">남은 미션들</h2>
+        <div class="remaining-list">
+            <div class="rem-item">가스레인지 기름때 닦기</div>
+            <div class="rem-item">창틀 먼지 흡입 + 닦기</div>
+            <div class="rem-item">싱크대 배수구 거름망 세척</div>
+            <div class="rem-item">침대 프레임 상단 먼지 제거</div>
+            <div class="rem-item">세면대 실리콘 틈 곰팡이 케어</div>
+            <div class="rem-item">신발 밑창 먼지 털기</div>
+        </div>
+    </section>
+
+    <button class="start-btn" data-role="mission-start">시작하기 →</button>
+
+</div>
+</body>
+</html>

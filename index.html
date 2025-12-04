@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Level Up! - 홈</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body class="page-home">
+    <div class="app-wrapper">
+
+        <header class="app-header">
+            <div class="app-title-wrap">
+                <img src="image/clean-levelup-logo.png" alt="Clean Level Up 로고" class="app-logo">
+                <h1 class="app-title">clean level up!</h1>
+            </div>
+        </header>
+
+        <main class="home-layout">
+
+            <section class="left-column">
+
+                <article class="card card--intro card--name">
+                    <div class="name-form" id="nameForm">
+                        <label for="userNameInput" class="name-label">이름을 입력해 주세요</label>
+                        <div class="name-input-row">
+                            <input type="text" id="userNameInput" class="name-input">
+                            <button type="button" class="name-save-btn" data-role="save-name">확인</button>
+                        </div>
+                    </div>
+                    <p id="welcomeText" class="welcome-text"></p>
+                </article>
+
+                <article class="card card--intro card--about">
+                    <h2 class="card-title">About</h2>
+                    <p class="card-text">
+                        Clean Level Up!은 청소를 게임처럼 미션처럼 수행하면서<br>
+                        건강한 생활 습관을 만들 수 있는 웹서비스입니다.<br>
+                        <strong>미션 · 커뮤니티 · 상점</strong>으로 이동해보세요.
+                    </p>
+
+                    <div class="feedback-section">
+                        <h3 class="feedback-title">서비스 만족도 별점</h3>
+                        <p class="feedback-subtitle">Clean Level Up!을 사용해 본 느낌을 알려주세요.</p>
+
+                        <div class="rating-stars" data-role="rating-stars">
+                            <button type="button" class="rating-star" data-value="1">★</button>
+                            <button type="button" class="rating-star" data-value="2">★</button>
+                            <button type="button" class="rating-star" data-value="3">★</button>
+                            <button type="button" class="rating-star" data-value="4">★</button>
+                            <button type="button" class="rating-star" data-value="5">★</button>
+                        </div>
+
+                        <textarea id="feedbackInput" class="feedback-input" rows="3" placeholder="자유롭게 적어주세요."></textarea>
+
+                        <button type="button" class="feedback-submit-btn" data-role="feedback-submit">
+                            피드백 보내기
+                        </button>
+
+                        <p id="feedbackThankyou" class="feedback-thankyou">
+                            감사합니다! <br>
+                            반영해서 더 나은 서비스를 제공할 수 있도록 노력하겠습니다. 💙
+                        </p>
+                    </div>
+                </article>
+
+            </section>
+
+            <section class="nav-cards">
+                <article class="card nav-card">
+                    <div class="nav-card-inner">
+                        <span class="nav-label nav-label--mission">Daily Mission</span>
+                        <h2 class="nav-title">미션</h2>
+                        <p class="nav-desc">
+                            오늘의 청소 미션과 체크리스트를 보고 완료하면 경험치와 포인트가 쌓여요.
+                        </p>
+                        <a href="mission.html" class="nav-btn">미션으로 이동하기 →</a>
+                    </div>
+                </article>
+
+                <article class="card nav-card">
+                    <div class="nav-card-inner">
+                        <span class="nav-label nav-label--community">Community</span>
+                        <h2 class="nav-title">커뮤니티</h2>
+                        <p class="nav-desc">
+                            전·후 사진, 청소 꿀팁, 챌린지까지. 다른 유저들과 서로 동기부여를 나눠요.
+                        </p>
+                        <a href="community.html" class="nav-btn">커뮤니티로 이동하기 →</a>
+                    </div>
+                </article>
+
+                <article class="card nav-card">
+                    <div class="nav-card-inner">
+                        <span class="nav-label nav-label--shop">Shop</span>
+                        <h2 class="nav-title">상점</h2>
+                        <p class="nav-desc">
+                            청소 용품을 구매하거나 모은 포인트로 청소 레벨을 꾸며 보세요.
+                        </p>
+                        <a href="shop.html" class="nav-btn">상점으로 이동하기 →</a>
+                    </div>
+                </article>
+            </section>
+
+        </main>
+
+        <footer class="app-footer">
+            © 2025 25-2 웹응용기초 4조 Clean Level Up! All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>

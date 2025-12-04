@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Level Up! - 커뮤니티</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body class="page-community">
+<div class="container">
+
+    <header class="community-header">
+        <a href="index.html" class="back-btn">←</a>
+        <h1 class="community-title">Community</h1>
+        <p class="community-subtitle">
+            오늘 완료한 미션을 인증하고 다른 사람들의 청소 루틴도 구경해 보세요.
+        </p>
+    </header>
+
+    <nav class="tab-menu">
+        <button class="tab-btn active" data-tab="feed">인증글 피드</button>
+        <button class="tab-btn" data-tab="ranking">랭킹</button>
+    </nav>
+
+    <div class="content-area">
+
+        <!-- ========== FEED ========== -->
+        <section id="feed" class="content-section active">
+
+            <div class="feed-intro">
+                <p class="feed-intro-title">오늘은 어떤 청소를 완료했나요?</p>
+                <p class="feed-intro-desc">
+                    전·후 사진, 짧은 후기, 꿀팁까지 자유롭게 남겨 주세요.<br>
+                    다른 사람의 인증을 보며 함께 동기부여를 받아요.
+                </p>
+            </div>
+
+            <div class="write-btn-area">
+                <button class="btn-write" data-role="open-write-modal">+ 인증글 쓰기</button>
+            </div>
+
+            <div class="feed-container" id="feedContainer">
+
+                <!-- 게시글 1 -->
+                <article class="feed-card">
+                    <div class="feed-header">
+                        <div class="user-info">
+                            <div class="avatar">🧹</div>
+                            <div>
+                                <div class="user-name">정예솜</div>
+                                <div class="time-text">오늘 · 싱크대 물곰팡이 미션</div>
+                            </div>
+                        </div>
+                        <div class="badge">오늘의 미션 완료</div>
+                    </div>
+
+                    <div class="feed-main">
+                        <div class="feed-image-wrapper">
+                            <img src="image/feed_sink.png" class="feed-image" alt="싱크대 전후">
+                        </div>
+                        <div class="feed-text">
+                            <div class="feed-content">
+                                싱크대 실리콘 틈에 까만 곰팡이가 스트레스였는데,<br>
+                                오늘의 미션 루틴으로 따라 하니까 훨씬 깔끔해졌어요!
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feed-actions">
+                        <button class="action-btn btn-like">
+                            <span class="icon">❤</span><span class="count">15</span>
+                        </button>
+                        <button class="action-btn btn-comment">
+                            <span class="icon">💬</span><span class="count">3</span>
+                        </button>
+                    </div>
+
+                    <div class="comment-section">
+                        <div class="comment-list">
+                            <div class="comment-item"><strong>임동균:</strong> 완전 깨끗해요!!</div>
+                            <div class="comment-item"><strong>조수빈:</strong> 대박 잘했다 😆</div>
+                        </div>
+                        <div class="comment-input-wrapper">
+                            <input type="text" class="comment-input" placeholder="댓글 작성...">
+                            <button class="comment-submit-btn">게시</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 게시글 2 -->
+                <article class="feed-card">
+                    <div class="feed-header">
+                        <div class="user-info">
+                            <div class="avatar">🚿</div>
+                            <div>
+                                <div class="user-name">임동균</div>
+                                <div class="time-text">어제 · 욕실 실리콘 틈 청소</div>
+                            </div>
+                        </div>
+                        <div class="badge badge-sub">습관 만들기</div>
+                    </div>
+
+                    <div class="feed-main">
+                        <div class="feed-image-wrapper">
+                            <img src="image/feed_bath.png" class="feed-image" alt="욕실 전후">
+                        </div>
+                        <div class="feed-text">
+                            <div class="feed-content">
+                                제거제 뿌리고 키친타월 붙여두니까 완전 하얘졌어요 ✨
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feed-actions">
+                        <button class="action-btn btn-like">
+                            <span class="icon">❤</span><span class="count">7</span>
+                        </button>
+                        <button class="action-btn btn-comment">
+                            <span class="icon">💬</span><span class="count">1</span>
+                        </button>
+                    </div>
+
+                    <div class="comment-section">
+                        <div class="comment-list">
+                            <div class="comment-item"><strong>청소요정:</strong> 너무 깔끔해요!</div>
+                        </div>
+                        <div class="comment-input-wrapper">
+                            <input type="text" class="comment-input" placeholder="댓글 작성...">
+                            <button class="comment-submit-btn">게시</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 게시글 3 -->
+                <article class="feed-card">
+                    <div class="feed-header">
+                        <div class="user-info">
+                            <div class="avatar">📚</div>
+                            <div>
+                                <div class="user-name">이연주</div>
+                                <div class="time-text">오늘 · 책상 리셋</div>
+                            </div>
+                        </div>
+                        <div class="badge badge-sub">집중력 업</div>
+                    </div>
+
+                    <div class="feed-main">
+                        <div class="feed-image-wrapper">
+                            <img src="image/feed_desk.png" class="feed-image" alt="책상 전후">
+                        </div>
+                        <div class="feed-text">
+                            <div class="feed-content">
+                                책상 위 물건 싹 치우고 필요한 것만 남겼더니<br>
+                                집중력까지 올라간 느낌이에요!
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feed-actions">
+                        <button class="action-btn btn-like">
+                            <span class="icon">❤</span><span class="count">11</span>
+                        </button>
+                        <button class="action-btn btn-comment">
+                            <span class="icon">💬</span><span class="count">2</span>
+                        </button>
+                    </div>
+
+                    <div class="comment-section">
+                        <div class="comment-list">
+                            <div class="comment-item"><strong>정예솜:</strong> 완전 깔끔 그 자체 😍</div>
+                        </div>
+                        <div class="comment-input-wrapper">
+                            <input type="text" class="comment-input" placeholder="댓글 작성...">
+                            <button class="comment-submit-btn">게시</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 게시글 4 -->
+                <article class="feed-card">
+                    <div class="feed-header">
+                        <div class="user-info">
+                            <div class="avatar">🧺</div>
+                            <div>
+                                <div class="user-name">조수빈</div>
+                                <div class="time-text">오늘 · 빨래정리 & 방 정돈</div>
+                            </div>
+                        </div>
+                        <div class="badge badge-sub">정리왕</div>
+                    </div>
+
+                    <div class="feed-main">
+                        <div class="feed-image-wrapper">
+                            <img src="image/feed_laundry.png" class="feed-image" alt="빨래 정리 전후">
+                        </div>
+                        <div class="feed-text">
+                            <div class="feed-content">
+                                쌓여있던 빨래를 한 번에 정리하고 방도 같이 치웠어요.<br>
+                                바닥이 보이니까 기분도 훨씬 상쾌해졌어요 😊
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feed-actions">
+                        <button class="action-btn btn-like">
+                            <span class="icon">❤</span><span class="count">8</span>
+                        </button>
+                        <button class="action-btn btn-comment">
+                            <span class="icon">💬</span><span class="count">1</span>
+                        </button>
+                    </div>
+
+                    <div class="comment-section">
+                        <div class="comment-list">
+                            <div class="comment-item"><strong>정예솜:</strong> 와 방 완전 호텔 같아 ✨</div>
+                        </div>
+                        <div class="comment-input-wrapper">
+                            <input type="text" class="comment-input" placeholder="댓글 작성...">
+                            <button class="comment-submit-btn">게시</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========== RANKING ========== -->
+        <section id="ranking" class="content-section">
+
+            <div class="ranking-podium">
+                <div class="podium-item rank-1">
+                    <div class="podium-avatar">🌟</div>
+                    <div class="rank-badge">1st</div>
+                    <div class="podium-name">정예솜</div>
+                    <div class="podium-level">LV.17</div>
+                </div>
+
+                <div class="podium-item rank-2">
+                    <div class="podium-avatar">🧹</div>
+                    <div class="rank-badge">2nd</div>
+                    <div class="podium-name">임동균</div>
+                    <div class="podium-level">LV.13</div>
+                </div>
+
+                <div class="podium-item rank-3">
+                    <div class="podium-avatar">👤</div>
+                    <div class="rank-badge">3rd</div>
+                    <div class="podium-name">조수빈</div>
+                    <div class="podium-level">LV.11</div>
+                </div>
+            </div>
+
+            <div class="ranking-list">
+
+                <div class="rank-item">
+                    <div class="rank-num">4</div>
+                    <div class="rank-info">
+                        <strong>청소요정</strong>
+                        <div class="rank-caption">꾸준함이 답이다</div>
+                    </div>
+                    <div class="rank-point">2,840 P</div>
+                </div>
+
+                <div class="rank-item">
+                    <div class="rank-num">5</div>
+                    <div class="rank-info">
+                        <strong>이연주</strong>
+                        <div class="rank-caption">10분 루틴 실천 중</div>
+                    </div>
+                    <div class="rank-point">2,310 P</div>
+                </div>
+
+                <div class="rank-item">
+                    <div class="rank-num">6</div>
+                    <div class="rank-info">
+                        <strong>방정리장인</strong>
+                        <div class="rank-caption">시험 전 필수 리셋</div>
+                    </div>
+                    <div class="rank-point">1,980 P</div>
+                </div>
+
+                <div class="rank-item my-rank">
+                    <div class="rank-num blue">32</div>
+                    <div class="rank-info">
+                        <strong>나 (Guest)</strong>
+                        <div class="rank-caption">이제 시작!</div>
+                    </div>
+                    <div class="rank-point">1,200 P</div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+</div>
+
+<div class="modal-overlay" id="writeModal">
+    <div class="modal-box">
+        <div class="modal-header">
+            <h2>새 인증글 작성</h2>
+            <button class="modal-close" data-role="close-write-modal">×</button>
+        </div>
+
+        <div class="input-group">
+            <label for="postContent">어떤 미션을 완료했나요?</label>
+            <textarea id="postContent" class="input-text" rows="4"></textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="postImage">인증 사진 첨부</label>
+            <input type="file" id="postImage" class="input-file" accept="image/*">
+        </div>
+
+        <button class="submit-btn" data-role="submit-post">등록하기</button>
+    </div>
+</div>
+
+</body>
+</html>
